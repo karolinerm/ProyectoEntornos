@@ -38,6 +38,9 @@ public class Empleado {
 		System.out.println("El salario es " + salario); //Commit
 	}
 
-
-	}
+    public void mostrarNombre() {
+        System.out.println("Nombre: " + nombre); //COMIIT3
+    }
+}
+	
 
