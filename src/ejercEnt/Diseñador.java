@@ -31,5 +31,8 @@ public void mostrarColorFavorito() {
 public void mostrarTipoDiseño() {
     System.out.println("Tipo de diseño: Gráfico");
 }
+public void mostrarTipo() {
+    System.out.println("Tipo de diseño: Gráfico");
+}
 }
 
