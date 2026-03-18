@@ -28,5 +28,8 @@ public void cobrar() {
 public void mostrarColorFavorito() {
     System.out.println("El color favorito del diseñador es azul");
 }
+public void mostrarTipoDiseño() {
+    System.out.println("Tipo de diseño: Gráfico");
+}
 }
 
