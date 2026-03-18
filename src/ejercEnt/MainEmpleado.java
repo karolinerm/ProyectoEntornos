@@ -25,7 +25,11 @@ public class MainEmpleado {
       }
       System.out.println("Total de trabajadores en la lista: " + contador);
       
-      //Nuevo contador trabbajadorres
+    //Nuevo contador trabbajadorres
+
+
+     
+
       
   Iterator <Trabajador> it = lista.iterator();
       
