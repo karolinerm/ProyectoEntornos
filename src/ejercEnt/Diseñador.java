@@ -24,6 +24,8 @@ public void trabajar() {
 public void cobrar() {
 	System.out.println("Sueldo " + salario);
 }
- 
+public void mostrarHerramienta() {
+    System.out.println("Herramienta: Photoshop"); 
+}
 
 }
