@@ -21,6 +21,9 @@ public void trabajar() {
 public void cobrar() {
 	System.out.println("Sueldo " + salario);
 }
+public void mostrarLenguaje() {
+    System.out.println("Lenguaje: Java");
+}
 }
 
 
