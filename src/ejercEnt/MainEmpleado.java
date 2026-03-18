@@ -6,6 +6,7 @@ import java.util.Iterator;
 
 public class MainEmpleado {
 	public static void main(String[] args) {
+		
 	Programador p1 = new Programador ("Laura", 5000);
 	Diseñador d1 = new Diseñador ("Lautaro", 7000);
 	Programador p2 = new Programador ("Kike", 200);
@@ -17,7 +18,15 @@ public class MainEmpleado {
       lista.add(d1);
       lista.add(p2);
       lista.add(d2);
-    
+      
+      int contador = 0;
+      for (Trabajador t : lista) {
+          contador++;
+      }
+      System.out.println("Total de trabajadores en la lista: " + contador);
+      
+      //Nuevo contador trabbajadorresok
+      
   Iterator <Trabajador> it = lista.iterator();
       
       while (it.hasNext()) {
