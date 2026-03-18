@@ -45,6 +45,9 @@ public class Empleado {
     public void mostrarEdad() {
         System.out.println("La edad del empleado es: " + edad);
     }
+    public void mostrarProyecto() {
+        System.out.println("Proyecto en curso: App móvil");
+    }
 }
 	
 
