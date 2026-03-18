@@ -21,6 +21,9 @@ public void trabajar() {
 public void cobrar() {
 	System.out.println("Sueldo " + salario);
 }
+public void mostrarProyecto() {
+    System.out.println("Proyecto en curso: App móvil");
+}
 }
 
 
