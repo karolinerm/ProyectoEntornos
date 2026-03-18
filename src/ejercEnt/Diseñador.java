@@ -3,7 +3,7 @@ package ejercEnt;
 
 
 public class Diseñador extends Empleado implements Trabajador {
-	
+
 
 public Diseñador(String nombre, double salario) {
 		super(nombre, salario);
@@ -24,8 +24,9 @@ public void trabajar() {
 public void cobrar() {
 	System.out.println("Sueldo " + salario);
 }
-public void mostrarHerramienta() {
-    System.out.println("Herramienta: Photoshop"); 
+ 
+public void mostrarColorFavorito() {
+    System.out.println("El color favorito del diseñador es azul");
+}
 }
 
-}
