@@ -3,6 +3,7 @@ package ejercEnt;
 public class Empleado {
 	protected String nombre;
 	protected double salario;
+	protected int edad;
 
 
 	public Empleado(String nombre, double salario) {
@@ -40,6 +41,9 @@ public class Empleado {
 
     public void mostrarNombre() {
         System.out.println("Nombre: " + nombre); //COMIIT3
+    }
+    public void mostrarEdad() {
+        System.out.println("La edad del empleado es: " + edad);
     }
 }
 	
